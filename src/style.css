@@ -1,16 +1,1 @@
 @import 'tailwindcss';
-
-@theme {
-    --color-muted: #6b6375;
-    --color-heading: #08060d;
-    --color-edge: #e5e4e7;
-    --color-code: #f4f3ec;
-    --color-accent: #aa3bff;
-    --color-social: rgba(244, 243, 236, 0.5);
-    --color-dark-surface: #16171d;
-    --color-dark-edge: #2e303a;
-    --color-dark-code: #1f2028;
-    --color-dark-social: rgba(47, 48, 58, 0.5);
-    --shadow-heavy:
-        0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.25);
-}
