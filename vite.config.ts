@@ -1,10 +1,7 @@
 import { defineConfig } from 'vite';
 import tailwindcss from '@tailwindcss/vite';
-// import legacy from '@vitejs/plugin-legacy'
+import legacy from '@vitejs/plugin-legacy';
 
 export default defineConfig({
-    plugins: [
-        tailwindcss(),
-        // legacy({})
-    ],
+    plugins: [tailwindcss(), legacy({})],
 });

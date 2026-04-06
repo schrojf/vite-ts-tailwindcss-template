@@ -1,5 +1,6 @@
 {
     "singleQuote": true,
     "plugins": ["prettier-plugin-tailwindcss"],
-    "tailwindStylesheet": "./src/style.css"
+    "tailwindStylesheet": "./src/style.css",
+    "tailwindFunctions": ["clsx"]
 }
